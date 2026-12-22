@@ -1,0 +1,26 @@
+# Secrets - never commit
+.env
+backend/.env
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Flutter / Dart
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/key.properties
+*.iml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local launcher (paths specific to this PC)
+start.bat
